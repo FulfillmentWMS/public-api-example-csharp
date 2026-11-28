@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>inspire-example</AssemblyName>
+    <RootNamespace>FulfillmentWms.Examples</RootNamespace>
+    <Version>1.0.0</Version>
+    <Description>A small console program that signs in with an INSPIRE API key and calls the INSPIRE public REST API.</Description>
+    <Copyright>Copyright 2025-2026 Fulfillment WMS</Copyright>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+  </PropertyGroup>
+
+</Project>
